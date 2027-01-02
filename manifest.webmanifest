@@ -1,0 +1,22 @@
+{
+  "name": "AI Tunnels",
+  "short_name": "Tunnels",
+  "description": "讓 Claude、ChatGPT、Grok、Gemini 等多個 AI 共用同一份記憶。",
+  "start_url": "/aitunnels-pages/",
+  "display": "standalone",
+  "background_color": "#F4EFE3",
+  "theme_color": "#F4EFE3",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
